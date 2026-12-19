@@ -1,0 +1,7 @@
+app/.env
+.venv/
+.vscode/
+app/resources/
+app/__pycache__
+app/agents/__pycache__
+app/ui/__pycache__
